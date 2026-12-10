@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f7f5">
+  <title>Drishti | Placement preparation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Fraunces:wght@600&family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <section class="auth-wrap" id="authView">
+    <div class="auth-panel">
+      <div class="brand"><span class="brand-mark">D</span><span>drishti</span></div>
+      <h1>Your next role<br>starts here.</h1>
+      <p>Prepare with purpose. Build the composure, clarity, and confidence to walk into your placement drive ready.</p>
+      <form class="auth-form" id="authForm">
+        <div class="field" data-signup-only><label for="studentName">Full name</label><input id="studentName" name="name" placeholder="Aarav Sharma" autocomplete="name" required></div>
+        <div class="field"><label for="studentEmail">Email address</label><input id="studentEmail" name="email" type="email" placeholder="you@college.edu" autocomplete="email" required></div>
+        <div class="field" data-signup-only><label for="studentCourse">Degree / course</label><input id="studentCourse" name="course" placeholder="B.Tech" required></div>
+        <div class="field" data-signup-only><label for="studentBranch">Branch</label><input id="studentBranch" name="branch" placeholder="Computer Science" required></div>
+        <div class="field full" data-signup-only><label for="gradYear">Graduation year</label><select id="gradYear" name="year" required><option value="">Choose your graduating year</option></select></div>
+        <div class="field full"><div class="error-text" id="authError" aria-live="polite"></div><button class="btn wide" type="submit">Create my workspace <span aria-hidden="true">↗</span></button></div>
+      </form>
+      <p class="small-muted" style="margin:15px 0 0">Your profile and practice history stay on this device.</p>
+      <p class="small-muted" style="margin:10px 0 0"><span id="authPrompt">Already have a workspace?</span> <button type="button" class="text-button" id="authModeToggle">Log in</button></p>
+    </div>
+    <aside class="auth-art"><div class="auth-quote"><div class="eyebrow">A clearer way forward</div><h2>Preparation changes the room.</h2><p>Practice the moments that matter, one round at a time.</p></div></aside>
+  </section>
+  <div id="appView" class="hidden">
+    <header class="topbar">
+      <div class="topbar-inner">
+        <a class="brand" href="#overview" data-route="overview" aria-label="Drishti overview"><svg class="header-eye-logo" viewBox="0 0 32 28" aria-hidden="true"><path class="eye-upper" d="M2.5 14C6 6.8 10.7 3.3 16 3.3S26 6.8 29.5 14"/><path class="eye-lower" d="M2.5 14C6 21.2 10.7 24.7 16 24.7S26 21.2 29.5 14"/><circle cx="16" cy="14" r="3.5"/></svg><span>Drishti</span></a>
+        <nav class="nav-tabs" aria-label="Main navigation">
+          <button class="nav-tab" data-route="overview">Overview</button><button class="nav-tab" data-route="drive">Placement Drive</button><button class="nav-tab" data-route="direct">Direct Interview</button><button class="nav-tab" data-route="profile">Profile &amp; Results</button>
+        </nav>
+        <div class="user-tools"><div class="avatar" id="navAvatar">D</div><span class="user-label" id="navName"></span><button class="btn secondary small" data-action="logout">Log out</button></div>
+      </div>
+    </header>
+    <main class="main" id="mainContent"></main>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="./script.js"></script>
+</body>
+</html>
